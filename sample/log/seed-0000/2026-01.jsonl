@@ -1,0 +1,4 @@
+{"at":"2026-01-04T09:00:00.000Z","device":"seed-0000","kind":"lekha.name","name":"Sample"}
+{"at":"2026-01-04T09:00:01.000Z","device":"seed-0000","kind":"units","distance":"km","volume":"L","currency":"INR"}
+{"at":"2026-01-04T09:01:00.000Z","device":"seed-0000","kind":"fill","entry":"a1","date":"2026-01-04","odometer":12000,"volume":"40.000","amount":"4000.00","brand":"HP","location":"Panaji","full":true,"gap":false}
+{"at":"2026-01-20T09:01:00.000Z","device":"seed-0000","kind":"fill","entry":"a2","date":"2026-01-20","odometer":12500,"volume":"35.000","amount":"3500.00","brand":"HP","location":"Margao","full":true,"gap":false}
