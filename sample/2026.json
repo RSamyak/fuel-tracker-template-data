@@ -1,0 +1,24 @@
+[
+  {
+    "id": "a1",
+    "date": "2026-01-04",
+    "odometer": 12000,
+    "volume": "40.000",
+    "amount": "4000.00",
+    "brand": "HP",
+    "location": "Panaji",
+    "full": true,
+    "gap": false
+  },
+  {
+    "id": "a2",
+    "date": "2026-01-20",
+    "odometer": 12500,
+    "volume": "35.000",
+    "amount": "3500.00",
+    "brand": "HP",
+    "location": "Margao",
+    "full": true,
+    "gap": false
+  }
+]
